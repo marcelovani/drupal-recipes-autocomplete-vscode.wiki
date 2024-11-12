@@ -1,5 +1,33 @@
 Welcome to the drupal-recipes-autocomplete-vscode wiki!
 
-Properties implementation
+Config Action implementation status:
 
-[ ] language.content_settings
+- [ ] [createForEach / createForEachIfNotExists](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#createforeach--createforeachifnotexists)
+- [ ] [disable](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#disable)
+- [ ] [enable](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#enable)
+- [ ] [set / setMultiple](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#set--setmultiple)
+- [ ] [setThirdPartySetting/setThirdPartySettings](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setthirdpartysettings)
+- [ ] [simpleConfigUpdate](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#simpleconfigupdate)
+- [ ] [addTaxonomyVocabularies](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#addentitytype---workflows)
+- [ ] [addItemToToolbar - CKEditor](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#additemtotoolbar---ckeditor)
+- [ ] [addToAllBundles - field storage](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#addtoallbundles---field-storage)
+- [ ] [grantPermission/grantPermissions](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#grantpermissions)
+- [ ] [grantPermissionsForEachNodeType](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#grantpermissions)
+- [ ] [grantPermissionsForEachMediaType](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#grantpermissions)
+- [ ] [grantPermissionsForEachTaxonomyVocabulary](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#grantpermissions)
+- [ ] [hideComponent/hideComponents](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#hidecomponents)
+- [ ] [placeBlockInAdminTheme/placeBlockInDefaultTheme](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#placeblockinadminthemeplaceblockindefaulttheme)
+- [ ] [setComponent/setComponents](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setcomponents)
+- [ ] [setDefaultValue](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setdefaultvalue)
+- [ ] [setDescription](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setdescription)
+- [ ] [setLabel](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setlabel)
+- [ ] [setMessage](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setmessage)
+- [ ] [setRecipients](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setrecipients)
+- [ ] [setRedirectPath](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setredirectpath)
+- [ ] [setRegion](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setregion)
+- [ ] [setReply](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setreply)
+- [ ] [setRequired](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setrequired)
+- [ ] [setSettings](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setsettings)
+- [ ] [setTranslatable](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#settranslatable)
+- [ ] [setWeight](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#setweight)
+- [ ] [Config Entity Wildcards](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#config-entity-wildcards)
