@@ -1,5 +1,3 @@
-Welcome to the drupal-recipes-autocomplete-vscode wiki!
-
 Config Action implementation status:
 
 - [ ] [createForEach / createForEachIfNotExists](https://git.drupalcode.org/project/distributions_recipes/-/blob/1.0.x/docs/config_action_list.md#createforeach--createforeachifnotexists)
